@@ -64,11 +64,6 @@ I build terminal tools, virtualization & cluster automation, and AI tooling.
 
 - [quake2](https://github.com/aginies/quake2) — Quake2 and mods
 
-## 📊 GitHub stats
-
-![Antoine's GitHub stats](https://github-readme-stats.vercel.app/api?username=aginies&show_icons=true&hide_title=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aginies&layout=compact)
-
 ---
 
 📍 France · 🏢 SUSE / openSUSE · 🐧 Running Linux since a while !
